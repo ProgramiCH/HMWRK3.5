@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/Users/Igra/CLionProjects/HMLS3.4/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.2\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\HMLS3_4.dir\\main.cpp.obj -c C:\\Users\\Igra\\CLionProjects\\HMLS3.4\\main.cpp",
+  "file": "C:/Users/Igra/CLionProjects/HMLS3.4/main.cpp",
+  "output": "C:/Users/Igra/CLionProjects/HMLS3.4/cmake-build-debug/CMakeFiles/HMLS3_4.dir/main.cpp.obj"
+}
+]
